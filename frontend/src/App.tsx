@@ -7,7 +7,7 @@ function App() {
     <BrowserRouter>
       <header className="bg-[#fff159] px-6 py-2 flex items-center gap-4 shadow-sm">
         <Link to="/items/MLA1" className="text-lg font-bold text-gray-800 hover:opacity-80">
-          MercadoLibreDemo
+          MeLiDemo
         </Link>
         <div className="flex-1 max-w-xl flex">
           <input

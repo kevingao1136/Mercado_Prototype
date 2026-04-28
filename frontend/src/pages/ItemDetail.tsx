@@ -157,7 +157,7 @@ export default function ItemDetail() {
 
           {/* Seller info */}
           <div className="border border-gray-200 rounded-lg p-4">
-            <SellerInfo seller={item.seller} />
+            <SellerInfo seller={item.seller} brand={item.brand} />
           </div>
 
           {/* Other purchase options */}

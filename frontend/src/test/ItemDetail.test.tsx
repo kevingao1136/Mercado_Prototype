@@ -5,6 +5,8 @@ import ItemDetail from '../pages/ItemDetail'
 import * as api from '../api/items'
 import type { Item, ItemSummary } from '../types/item'
 
+// fetchItems is also called by ItemDetail — must be mocked to prevent real fetch in jsdom
+
 const mockItem: Item = {
   id: 'item-001',
   title: 'Samsung Galaxy S24',
@@ -77,6 +79,7 @@ describe('ItemDetail', () => {
   beforeEach(() => {
     vi.spyOn(api, 'fetchItem').mockResolvedValue(mockItem)
     vi.spyOn(api, 'fetchRelated').mockResolvedValue(mockRelated)
+    vi.spyOn(api, 'fetchItems').mockResolvedValue(mockRelated)
   })
 
   it('shows loading state initially', () => {

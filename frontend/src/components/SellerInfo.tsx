@@ -2,17 +2,19 @@ import type { Seller } from '../types/item'
 
 interface Props {
   seller: Seller
+  brand: string
 }
 
-export default function SellerInfo({ seller }: Props) {
+export default function SellerInfo({ seller, brand }: Props) {
   const ratingMap: Record<string, number> = { poor: 1, fair: 2, neutral: 3, good: 4, excellent: 5 }
   const ratingStars = ratingMap[seller.rating] ?? 3
+  const storeImage = `/images/sellers/${brand}.png`
 
   return (
     <div>
-      {/* Official store logo placeholder */}
-      <div className="bg-gray-900 rounded-lg h-20 flex items-center justify-center mb-3">
-        <span className="text-white text-lg font-bold">Official Store</span>
+      {/* Official store image */}
+      <div className="rounded-lg h-20 overflow-hidden mb-3">
+        <img src={storeImage} alt={`${brand} Official Store`} className="w-full h-full object-cover" />
       </div>
 
       {/* Store name + verified */}

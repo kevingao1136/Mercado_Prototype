@@ -1,0 +1,405 @@
+[
+  {
+    "id": "MLA1",
+    "title": "Samsung Galaxy A55 5G Dual SIM 256GB Dark Blue 8GB RAM",
+    "brand": "Samsung",
+    "price": 439,
+    "original_price": 499,
+    "discount_pct": 12,
+    "currency": "USD",
+    "installments": { "count": 10, "amount": 43.9, "interest_free": true },
+    "rating": 4.8,
+    "review_count": 799,
+    "sold_count": 500,
+    "stock": 50,
+    "condition": "new",
+    "badge": "BEST SELLER",
+    "badge_rank": "8th in Cell Phones & Smartphones",
+    "seller": { "name": "Samsung Official Store", "is_official": true, "sales": 5000, "rating": "good" },
+    "images": [
+      "/images/products/MLA1/dark-blue/1.jpg",
+      "/images/products/MLA1/dark-blue/2.jpg",
+      "/images/products/MLA1/dark-blue/3.jpg",
+      "/images/products/MLA1/dark-blue/4.jpg",
+      "/images/products/MLA1/dark-blue/5.jpg"
+    ],
+    "thumbnail": "/images/products/MLA1/dark-blue/1.jpg",
+    "colors": [
+      {
+        "name": "Dark Blue",
+        "hex": "#1a1a2e",
+        "images": [
+          "/images/products/MLA1/dark-blue/1.jpg",
+          "/images/products/MLA1/dark-blue/2.jpg",
+          "/images/products/MLA1/dark-blue/3.jpg",
+          "/images/products/MLA1/dark-blue/4.jpg",
+          "/images/products/MLA1/dark-blue/5.jpg"
+        ]
+      },
+      {
+        "name": "Lilac",
+        "hex": "#c8a2c8",
+        "images": [
+          "/images/products/MLA1/lilac/1.jpg",
+          "/images/products/MLA1/lilac/2.jpg",
+          "/images/products/MLA1/lilac/3.jpg",
+          "/images/products/MLA1/lilac/4.jpg",
+          "/images/products/MLA1/lilac/5.jpg"
+        ]
+      }
+    ],
+    "highlights": ["RAM: 8 GB", "Unlocked device so you can choose your preferred carrier.", "Internal storage: 256 GB."],
+    "specs": {
+      "screen_size": "6.6\"",
+      "ram": "8 GB",
+      "storage": "256 GB",
+      "main_camera": "50 Mpx",
+      "front_camera": "32 Mpx",
+      "nfc": true,
+      "unlock": "Fingerprint and facial recognition"
+    },
+    "description": "Power and efficiency. With its powerful processor and 8 GB of RAM, your device will achieve high performance with fast content streaming and run multiple apps simultaneously without slowdowns.\n\nUnlimited storage capacity. With 256 GB of internal storage you can download all the content you want without worrying about space.",
+    "payment_methods": {
+      "credit_cards": ["visa", "mastercard", "amex", "oca"],
+      "debit_cards": ["visa_debit", "mastercard_debit"],
+      "cash": ["abitab", "redpagos"]
+    },
+    "shipping": { "free": true, "label": "Free shipping nationwide" },
+    "warranty": "1-year manufacturer warranty",
+    "return_policy": "Free returns. You have 30 days from when you receive it."
+  },
+  {
+    "id": "MLA2",
+    "title": "Samsung Galaxy M55 5G 8/256GB Dual SIM Blue Tiendazero",
+    "brand": "Samsung",
+    "price": 421,
+    "original_price": 485,
+    "discount_pct": 13,
+    "currency": "USD",
+    "installments": { "count": 10, "amount": 42.1, "interest_free": true },
+    "rating": 4.6,
+    "review_count": 312,
+    "sold_count": 320,
+    "stock": 30,
+    "condition": "new",
+    "badge": null,
+    "badge_rank": null,
+    "seller": { "name": "Samsung Official Store", "is_official": true, "sales": 5000, "rating": "good" },
+    "images": [
+      "/images/products/MLA2/blue/1.jpg",
+      "/images/products/MLA2/blue/2.jpg",
+      "/images/products/MLA2/blue/3.jpg"
+    ],
+    "thumbnail": "/images/products/MLA2/blue/1.jpg",
+    "colors": [
+      {
+        "name": "Blue",
+        "hex": "#0057a8",
+        "images": [
+          "/images/products/MLA2/blue/1.jpg",
+          "/images/products/MLA2/blue/2.jpg",
+          "/images/products/MLA2/blue/3.jpg"
+        ]
+      }
+    ],
+    "highlights": ["RAM: 8 GB", "6.7\" Super AMOLED display", "5000 mAh battery with 45W fast charging."],
+    "specs": {
+      "screen_size": "6.7\"",
+      "ram": "8 GB",
+      "storage": "256 GB",
+      "main_camera": "50 Mpx",
+      "front_camera": "16 Mpx",
+      "nfc": true,
+      "unlock": "Side fingerprint"
+    },
+    "description": "The Samsung Galaxy M55 5G features a 6.7-inch Super AMOLED display and a 5000 mAh battery with 45W fast charging so you never run out of power.",
+    "payment_methods": {
+      "credit_cards": ["visa", "mastercard", "amex", "oca"],
+      "debit_cards": ["visa_debit", "mastercard_debit"],
+      "cash": ["abitab", "redpagos"]
+    },
+    "shipping": { "free": true, "label": "Free shipping nationwide" },
+    "warranty": "1-year manufacturer warranty",
+    "return_policy": "Free returns. You have 30 days from when you receive it."
+  },
+  {
+    "id": "MLA3",
+    "title": "Motorola Edge 50 Fusion 5G 256GB Arctic Blue 8GB RAM",
+    "brand": "Motorola",
+    "price": 419,
+    "original_price": 470,
+    "discount_pct": 11,
+    "currency": "USD",
+    "installments": { "count": 10, "amount": 41.9, "interest_free": true },
+    "rating": 4.7,
+    "review_count": 540,
+    "sold_count": 410,
+    "stock": 25,
+    "condition": "new",
+    "badge": null,
+    "badge_rank": null,
+    "seller": { "name": "Motorola Official Store", "is_official": true, "sales": 3200, "rating": "good" },
+    "images": [
+      "/images/products/MLA3/arctic-blue/1.jpg",
+      "/images/products/MLA3/arctic-blue/2.jpg",
+      "/images/products/MLA3/arctic-blue/3.jpg",
+      "/images/products/MLA3/arctic-blue/4.jpg"
+    ],
+    "thumbnail": "/images/products/MLA3/arctic-blue/1.jpg",
+    "colors": [
+      {
+        "name": "Arctic Blue",
+        "hex": "#4fc3f7",
+        "images": [
+          "/images/products/MLA3/arctic-blue/1.jpg",
+          "/images/products/MLA3/arctic-blue/2.jpg",
+          "/images/products/MLA3/arctic-blue/3.jpg",
+          "/images/products/MLA3/arctic-blue/4.jpg"
+        ]
+      }
+    ],
+    "highlights": ["6.7\" pOLED display with 144Hz", "50 Mpx main camera with OIS", "68W TurboPower charging."],
+    "specs": {
+      "screen_size": "6.7\"",
+      "ram": "8 GB",
+      "storage": "256 GB",
+      "main_camera": "50 Mpx",
+      "front_camera": "32 Mpx",
+      "nfc": true,
+      "unlock": "Side fingerprint"
+    },
+    "description": "The Motorola Edge 50 Fusion combines a 144Hz pOLED display with the power of the Snapdragon 7s Gen 2 and a 50 Mpx camera with optical stabilization for sharp photos in any situation.",
+    "payment_methods": {
+      "credit_cards": ["visa", "mastercard", "amex", "oca"],
+      "debit_cards": ["visa_debit", "mastercard_debit"],
+      "cash": ["abitab", "redpagos"]
+    },
+    "shipping": { "free": true, "label": "Free shipping nationwide" },
+    "warranty": "1-year manufacturer warranty",
+    "return_policy": "Free returns. You have 30 days from when you receive it."
+  },
+  {
+    "id": "MLA4",
+    "title": "Samsung Galaxy A16 5G 8GB 256GB Black",
+    "brand": "Samsung",
+    "price": 326,
+    "original_price": 337,
+    "discount_pct": 3,
+    "currency": "USD",
+    "installments": { "count": 10, "amount": 32.6, "interest_free": true },
+    "rating": 4.5,
+    "review_count": 198,
+    "sold_count": 280,
+    "stock": 60,
+    "condition": "new",
+    "badge": null,
+    "badge_rank": null,
+    "seller": { "name": "Samsung Official Store", "is_official": true, "sales": 5000, "rating": "good" },
+    "images": [
+      "/images/products/MLA4/black/1.jpg",
+      "/images/products/MLA4/black/2.jpg",
+      "/images/products/MLA4/black/3.jpg",
+      "/images/products/MLA4/black/4.jpg",
+      "/images/products/MLA4/black/5.jpg"
+    ],
+    "thumbnail": "/images/products/MLA4/black/1.jpg",
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#111827",
+        "images": [
+          "/images/products/MLA4/black/1.jpg",
+          "/images/products/MLA4/black/2.jpg",
+          "/images/products/MLA4/black/3.jpg",
+          "/images/products/MLA4/black/4.jpg",
+          "/images/products/MLA4/black/5.jpg"
+        ]
+      }
+    ],
+    "highlights": ["RAM: 8 GB", "6.7\" Super AMOLED display", "5000 mAh battery."],
+    "specs": {
+      "screen_size": "6.7\"",
+      "ram": "8 GB",
+      "storage": "256 GB",
+      "main_camera": "50 Mpx",
+      "front_camera": "13 Mpx",
+      "nfc": false,
+      "unlock": "Side fingerprint"
+    },
+    "description": "The Samsung Galaxy A16 5G offers 5G connectivity at an affordable price, with a 6.7-inch Super AMOLED display and long-lasting battery.",
+    "payment_methods": {
+      "credit_cards": ["visa", "mastercard", "amex", "oca"],
+      "debit_cards": ["visa_debit", "mastercard_debit"],
+      "cash": ["abitab", "redpagos"]
+    },
+    "shipping": { "free": true, "label": "Free shipping nationwide" },
+    "warranty": "1-year manufacturer warranty",
+    "return_policy": "Free returns. You have 30 days from when you receive it."
+  },
+  {
+    "id": "MLA5",
+    "title": "Samsung Galaxy S25 256GB Phantom Black 12GB RAM",
+    "brand": "Samsung",
+    "price": 959,
+    "original_price": 1349,
+    "discount_pct": 29,
+    "currency": "USD",
+    "installments": { "count": 10, "amount": 95.9, "interest_free": true },
+    "rating": 4.9,
+    "review_count": 1024,
+    "sold_count": 900,
+    "stock": 15,
+    "condition": "new",
+    "badge": "BEST SELLER",
+    "badge_rank": "1st in Cell Phones & Smartphones",
+    "seller": { "name": "Samsung Official Store", "is_official": true, "sales": 5000, "rating": "good" },
+    "images": [
+      "/images/products/MLA5/phantom-black/1.jpg",
+      "/images/products/MLA5/phantom-black/2.jpg",
+      "/images/products/MLA5/phantom-black/3.jpg",
+      "/images/products/MLA5/phantom-black/4.jpg",
+      "/images/products/MLA5/phantom-black/5.jpg"
+    ],
+    "thumbnail": "/images/products/MLA5/phantom-black/1.jpg",
+    "colors": [
+      {
+        "name": "Phantom Black",
+        "hex": "#0f0f0f",
+        "images": [
+          "/images/products/MLA5/phantom-black/1.jpg",
+          "/images/products/MLA5/phantom-black/2.jpg",
+          "/images/products/MLA5/phantom-black/3.jpg",
+          "/images/products/MLA5/phantom-black/4.jpg",
+          "/images/products/MLA5/phantom-black/5.jpg"
+        ]
+      }
+    ],
+    "highlights": ["Snapdragon 8 Elite for Galaxy", "50 Mpx camera with 3x optical zoom", "Galaxy AI built-in."],
+    "specs": {
+      "screen_size": "6.2\"",
+      "ram": "12 GB",
+      "storage": "256 GB",
+      "main_camera": "50 Mpx",
+      "front_camera": "12 Mpx",
+      "nfc": true,
+      "unlock": "In-display fingerprint"
+    },
+    "description": "The Samsung Galaxy S25 redefines the mobile experience with Galaxy AI, the Snapdragon 8 Elite processor, and a next-generation triple camera.",
+    "payment_methods": {
+      "credit_cards": ["visa", "mastercard", "amex", "oca"],
+      "debit_cards": ["visa_debit", "mastercard_debit"],
+      "cash": ["abitab", "redpagos"]
+    },
+    "shipping": { "free": true, "label": "Free shipping nationwide" },
+    "warranty": "1-year manufacturer warranty",
+    "return_policy": "Free returns. You have 30 days from when you receive it."
+  },
+  {
+    "id": "MLA6",
+    "title": "Samsung Galaxy S25 Plus 512GB Phantom Black 12GB RAM",
+    "brand": "Samsung",
+    "price": 1379,
+    "original_price": 1699,
+    "discount_pct": 19,
+    "currency": "USD",
+    "installments": { "count": 10, "amount": 137.9, "interest_free": true },
+    "rating": 4.9,
+    "review_count": 876,
+    "sold_count": 750,
+    "stock": 10,
+    "condition": "new",
+    "badge": null,
+    "badge_rank": null,
+    "seller": { "name": "Samsung Official Store", "is_official": true, "sales": 5000, "rating": "good" },
+    "images": [
+      "/images/products/MLA6/phantom-black/1.jpg",
+      "/images/products/MLA6/phantom-black/2.jpg",
+      "/images/products/MLA6/phantom-black/3.jpg"
+    ],
+    "thumbnail": "/images/products/MLA6/phantom-black/1.jpg",
+    "colors": [
+      {
+        "name": "Phantom Black",
+        "hex": "#1a1a1a",
+        "images": [
+          "/images/products/MLA6/phantom-black/1.jpg",
+          "/images/products/MLA6/phantom-black/2.jpg",
+          "/images/products/MLA6/phantom-black/3.jpg"
+        ]
+      }
+    ],
+    "highlights": ["6.7\" Dynamic AMOLED 2X display", "4900 mAh battery with 45W charging", "Galaxy AI built-in."],
+    "specs": {
+      "screen_size": "6.7\"",
+      "ram": "12 GB",
+      "storage": "512 GB",
+      "main_camera": "50 Mpx",
+      "front_camera": "12 Mpx",
+      "nfc": true,
+      "unlock": "In-display fingerprint"
+    },
+    "description": "The Samsung Galaxy S25+ takes the Galaxy AI experience to the next level with a larger display, more storage, and a higher-capacity battery.",
+    "payment_methods": {
+      "credit_cards": ["visa", "mastercard", "amex", "oca"],
+      "debit_cards": ["visa_debit", "mastercard_debit"],
+      "cash": ["abitab", "redpagos"]
+    },
+    "shipping": { "free": true, "label": "Free shipping nationwide" },
+    "warranty": "1-year manufacturer warranty",
+    "return_policy": "Free returns. You have 30 days from when you receive it."
+  },
+  {
+    "id": "MLA7",
+    "title": "Motorola G85 5G 256GB Gray 8GB RAM",
+    "brand": "Motorola",
+    "price": 329,
+    "original_price": 365,
+    "discount_pct": 10,
+    "currency": "USD",
+    "installments": { "count": 10, "amount": 32.9, "interest_free": true },
+    "rating": 4.6,
+    "review_count": 423,
+    "sold_count": 390,
+    "stock": 45,
+    "condition": "new",
+    "badge": null,
+    "badge_rank": null,
+    "seller": { "name": "Motorola Official Store", "is_official": true, "sales": 3200, "rating": "good" },
+    "images": [
+      "/images/products/MLA7/gray/1.jpg",
+      "/images/products/MLA7/gray/2.jpg",
+      "/images/products/MLA7/gray/3.jpg"
+    ],
+    "thumbnail": "/images/products/MLA7/gray/1.jpg",
+    "colors": [
+      {
+        "name": "Gray",
+        "hex": "#4b5563",
+        "images": [
+          "/images/products/MLA7/gray/1.jpg",
+          "/images/products/MLA7/gray/2.jpg",
+          "/images/products/MLA7/gray/3.jpg"
+        ]
+      }
+    ],
+    "highlights": ["6.67\" pOLED display with 120Hz", "50 Mpx camera with OIS", "5000 mAh battery with 33W charging."],
+    "specs": {
+      "screen_size": "6.67\"",
+      "ram": "8 GB",
+      "storage": "256 GB",
+      "main_camera": "50 Mpx",
+      "front_camera": "16 Mpx",
+      "nfc": false,
+      "unlock": "Side fingerprint"
+    },
+    "description": "The Motorola G85 5G delivers a premium experience at an affordable price, with a 120Hz pOLED display, 50 Mpx camera with OIS, and 5G connectivity.",
+    "payment_methods": {
+      "credit_cards": ["visa", "mastercard", "amex", "oca"],
+      "debit_cards": ["visa_debit", "mastercard_debit"],
+      "cash": ["abitab", "redpagos"]
+    },
+    "shipping": { "free": true, "label": "Free shipping nationwide" },
+    "warranty": "1-year manufacturer warranty",
+    "return_policy": "Free returns. You have 30 days from when you receive it."
+  }
+]
